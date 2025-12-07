@@ -1,0 +1,1140 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99,
+						100,
+						101,
+						102,
+						103,
+						104,
+						105,
+						106,
+						107,
+						108,
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						117,
+						118,
+						119,
+						120
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "objektno_programiranje",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99,
+						100,
+						101,
+						102,
+						103,
+						104,
+						105,
+						106,
+						107,
+						108,
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						117,
+						118,
+						119,
+						120
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "1.1.reshenie::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.1.reshenie-Debug-5055b8efb706767d3330.json",
+					"name" : "1.1.reshenie",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.Book_so_template::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.Book_so_template-Debug-dd418be2565eca0facf6.json",
+					"name" : "1.Book_so_template",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.Book_so_vektor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.Book_so_vektor-Debug-dd6ddde902a30aeab528.json",
+					"name" : "1.Book_so_vektor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.CD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.CD-Debug-3117d6716d40501c2507.json",
+					"name" : "1.CD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.Date::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.Date-Debug-56abbb1fe18eb0b435be.json",
+					"name" : "1.Date",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.biblioteka_dadoteka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.biblioteka_dadoteka-Debug-31939890359b341b2805.json",
+					"name" : "1.biblioteka_dadoteka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.dati_razl_megju_niv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.dati_razl_megju_niv-Debug-c31f95c03be36c57f83c.json",
+					"name" : "1.dati_razl_megju_niv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.geometriski_tela::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.geometriski_tela-Debug-3d4e2b85ed8f1048cc87.json",
+					"name" : "1.geometriski_tela",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.geometriski_tela_so_iskluchoci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.geometriski_tela_so_iskluchoci-Debug-8e06c1f74056f9778fde.json",
+					"name" : "1.geometriski_tela_so_iskluchoci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.hotelska_rezervacija::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.hotelska_rezervacija-Debug-a3a23eeeab405bb51761.json",
+					"name" : "1.hotelska_rezervacija",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.igroteka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.igroteka-Debug-99748df60200fe704816.json",
+					"name" : "1.igroteka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.knigi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.knigi-Debug-2ec7714ae31c6db154a7.json",
+					"name" : "1.knigi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.kosharka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.kosharka-Debug-90729b7f21f0d267864f.json",
+					"name" : "1.kosharka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.nba::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.nba-Debug-721098b374543a9a8d38.json",
+					"name" : "1.nba",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.profili::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.profili-Debug-3a7b1d1c342c0fdc4e8f.json",
+					"name" : "1.profili",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.teniski_igrach::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.teniski_igrach-Debug-c946324d3db3c67e0471.json",
+					"name" : "1.teniski_igrach",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.transakcii::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.transakcii-Debug-71f023d1e8fa760aa86f.json",
+					"name" : "1.transakcii",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.triaglonik::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.triaglonik-Debug-e4466bc3f64f7ac591b4.json",
+					"name" : "1.triaglonik",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.uber::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.uber-Debug-a60527345912bcfb9664.json",
+					"name" : "1.uber",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "1.vozila::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-1.vozila-Debug-dc4d1cec3e3664db24af.json",
+					"name" : "1.vozila",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "10.finki_oglasnik::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-10.finki_oglasnik-Debug-cd7adae18ba6714aced6.json",
+					"name" : "10.finki_oglasnik",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "10.hoteli_i_sobi_so_operator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-10.hoteli_i_sobi_so_operator-Debug-2049a172f4463da1228a.json",
+					"name" : "10.hoteli_i_sobi_so_operator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "10.igrac_komp_igra::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-10.igrac_komp_igra-Debug-7cd1ba64fb203977d461.json",
+					"name" : "10.igrac_komp_igra",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11.agol::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11.agol-Debug-98113cf10048b7584b34.json",
+					"name" : "11.agol",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11.kupvanje_kola::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11.kupvanje_kola-Debug-77c56915015acec680cb.json",
+					"name" : "11.kupvanje_kola",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11.pretstava::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11.pretstava-Debug-deafababacca7ba39e9d.json",
+					"name" : "11.pretstava",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11.ucesnici_vo_maraton::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11.ucesnici_vo_maraton-Debug-69a965828f3725ccd307.json",
+					"name" : "11.ucesnici_vo_maraton",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "11.ucesnici_vo_maraton_so_plus1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-11.ucesnici_vo_maraton_so_plus1-Debug-ea323a9fa6a10e3224cf.json",
+					"name" : "11.ucesnici_vo_maraton_so_plus1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "12.picerija::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-12.picerija-Debug-9f3cf4fd2c701bdcc8e4.json",
+					"name" : "12.picerija",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "12.telefoni_servis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-12.telefoni_servis-Debug-93124b3ca97e1fb235ec.json",
+					"name" : "12.telefoni_servis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "13.file_slika::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-13.file_slika-Debug-62f849850547cee78b62.json",
+					"name" : "13.file_slika",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "13.zicari_vo_planinarski_dom::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-13.zicari_vo_planinarski_dom-Debug-dcc2436aeecdcbe16332.json",
+					"name" : "13.zicari_vo_planinarski_dom",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "14.files-dadoteki::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-14.files-dadoteki-Debug-51687709476557c6c738.json",
+					"name" : "14.files-dadoteki",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "14.sms::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-14.sms-Debug-7c696151b7e5ba005a43.json",
+					"name" : "14.sms",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "15-16.rabotna_nedela::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-15-16.rabotna_nedela-Debug-fd4725550087a63ed8dd.json",
+					"name" : "15-16.rabotna_nedela",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "15.studenski_kurs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-15.studenski_kurs-Debug-b2cb16afbf36cd71ddaa.json",
+					"name" : "15.studenski_kurs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "16.transport::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-16.transport-Debug-78488991a9f6a252c5bc.json",
+					"name" : "16.transport",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "17.finki_cloud::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-17.finki_cloud-Debug-8111cb1d7b89f516f3dc.json",
+					"name" : "17.finki_cloud",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "17.fudbal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-17.fudbal-Debug-cd5c42b616e440f4c474.json",
+					"name" : "17.fudbal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "19.ice_cream::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-19.ice_cream-Debug-75ccf087fc6688414614.json",
+					"name" : "19.ice_cream",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.1.reshenie::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.1.reshenie-Debug-773478b574cd8d2dbc0b.json",
+					"name" : "2.1.reshenie",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.Fudbal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.Fudbal-Debug-25bd6287ee89a87702bc.json",
+					"name" : "2.Fudbal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.biblioteka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.biblioteka-Debug-d2eee9ea139368d8284e.json",
+					"name" : "2.biblioteka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.dropki::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.dropki-Debug-1ddfd6ccb6c40d8df724.json",
+					"name" : "2.dropki",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.grupi_na_soc_mrezha::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.grupi_na_soc_mrezha-Debug-901e1036dc9c7f25d70a.json",
+					"name" : "2.grupi_na_soc_mrezha",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.kola::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.kola-Debug-1e37839a053b362e0bd5.json",
+					"name" : "2.kola",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.kvadrat_pravoagolnik::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.kvadrat_pravoagolnik-Debug-2912369a7903e79d5696.json",
+					"name" : "2.kvadrat_pravoagolnik",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.kviz::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.kviz-Debug-1170403a08bda1aad3d2.json",
+					"name" : "2.kviz",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.listi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.listi-Debug-1f95c4e76ae2e17d0065.json",
+					"name" : "2.listi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.post::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.post-Debug-9e7ed32d4fa2f0785f76.json",
+					"name" : "2.post",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.produkti_so_popust::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.produkti_so_popust-Debug-a72d60e8c5f755a14c40.json",
+					"name" : "2.produkti_so_popust",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.smetka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.smetka-Debug-941da1675cd861f17934.json",
+					"name" : "2.smetka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.smetka_iskluchoci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.smetka_iskluchoci-Debug-a0361dcbd006af7d5151.json",
+					"name" : "2.smetka_iskluchoci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.tenis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.tenis-Debug-770e3b1cc12bd977c25d.json",
+					"name" : "2.tenis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.user_achievments::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.user_achievments-Debug-5ca74650814d884d950e.json",
+					"name" : "2.user_achievments",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.vozaci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.vozaci-Debug-ce7864cb839091a2e033.json",
+					"name" : "2.vozaci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.vraboten::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.vraboten-Debug-4c24ca30e27df3b6c3a4.json",
+					"name" : "2.vraboten",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "2.vraboteni_i_kompanii::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-2.vraboteni_i_kompanii-Debug-dadad17b90126d0fbdbb.json",
+					"name" : "2.vraboteni_i_kompanii",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "20.doktor_pacient::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-20.doktor_pacient-Debug-502ec5bd5e434a623423.json",
+					"name" : "20.doktor_pacient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "21.tanc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-21.tanc-Debug-5b75239fb8aca58e084d.json",
+					"name" : "21.tanc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "22.krug::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-22.krug-Debug-0fbe13cc99a46254d901.json",
+					"name" : "22.krug",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "22.potpishuvachi_dogovor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-22.potpishuvachi_dogovor-Debug-480f83291502ef60a895.json",
+					"name" : "22.potpishuvachi_dogovor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "22.proizvod_faktura::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-22.proizvod_faktura-Debug-4f54d81bd06e3e53044e.json",
+					"name" : "22.proizvod_faktura",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.1.kompleksen_broj_operaci_so_menvanje_na_prvata_promenliva::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.1.kompleksen_broj_operaci_so_menvanje_na_prvata_promenliva-Debug-3324f2561d2f303ec39b.json",
+					"name" : "3.1.kompleksen_broj_operaci_so_menvanje_na_prvata_promenliva",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.2.kompleksen_broj_so_operaci_vo_nova_promenliva::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.2.kompleksen_broj_so_operaci_vo_nova_promenliva-Debug-3b9074b0289da654c24a.json",
+					"name" : "3.2.kompleksen_broj_so_operaci_vo_nova_promenliva",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.Vraboten::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.Vraboten-Debug-907d3d998f662b221a79.json",
+					"name" : "3.Vraboten",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.akci_klienti::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.akci_klienti-Debug-ab5e6d443898de22947b.json",
+					"name" : "3.akci_klienti",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.alokacija::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.alokacija-Debug-6aa88b382329f0f80d8e.json",
+					"name" : "3.alokacija",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.email::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.email-Debug-b5e0c31161611233328f.json",
+					"name" : "3.email",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.fudbal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.fudbal-Debug-45920c5168c0182226c8.json",
+					"name" : "3.fudbal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.kompleksen_broj::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.kompleksen_broj-Debug-d41701788d1040db648b.json",
+					"name" : "3.kompleksen_broj",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.kurs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.kurs-Debug-a7eb92aeca854857d43b.json",
+					"name" : "3.kurs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.lekar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.lekar-Debug-22575a3be694eaabf37a.json",
+					"name" : "3.lekar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.povici::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.povici-Debug-b378ddd7cbc7516dd28b.json",
+					"name" : "3.povici",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "3.studenti_static::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3.studenti_static-Debug-553d9c949e4505949724.json",
+					"name" : "3.studenti_static",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "33.film::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-33.film-Debug-6a9f55082c8364e66797.json",
+					"name" : "33.film",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.alien::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.alien-Debug-2e709ed4e5de2b4928d0.json",
+					"name" : "4.alien",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.kurs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.kurs-Debug-712e9ae77dc6b737e304.json",
+					"name" : "4.kurs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.nedvizhnini::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.nedvizhnini-Debug-9b769269f7652a38325e.json",
+					"name" : "4.nedvizhnini",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.patnik_voz::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.patnik_voz-Debug-c834eef7e714dda4eee4.json",
+					"name" : "4.patnik_voz",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.pica::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.pica-Debug-333f824b8015c30ae219.json",
+					"name" : "4.pica",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.studenti::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.studenti-Debug-a29bd659ba1b024e6e1c.json",
+					"name" : "4.studenti",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.telefon::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.telefon-Debug-1e949fbdc300dbb9a9a8.json",
+					"name" : "4.telefon",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.uchilishte::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.uchilishte-Debug-ccf0f722164ea2e6bfc5.json",
+					"name" : "4.uchilishte",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "4.vozila::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-4.vozila-Debug-2bb1378bd585ec934f92.json",
+					"name" : "4.vozila",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "44.3_vo_1_soba::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-44.3_vo_1_soba-Debug-7c63477dc210f0712c0d.json",
+					"name" : "44.3_vo_1_soba",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.drzhava_pechati_pretsedatel_na_drzhavata_so_grad_so_najmn_zhiteli::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.drzhava_pechati_pretsedatel_na_drzhavata_so_grad_so_najmn_zhiteli-Debug-c7668ca3c112ce0a998f.json",
+					"name" : "5.drzhava_pechati_pretsedatel_na_drzhavata_so_grad_so_najmn_zhiteli",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.ekipa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.ekipa-Debug-966d8edbaab5e7453a05.json",
+					"name" : "5.ekipa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.gitari::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.gitari-Debug-938a41448e5a26000858.json",
+					"name" : "5.gitari",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.instrumenti::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.instrumenti-Debug-378102a2f6812e48f367.json",
+					"name" : "5.instrumenti",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.knizhara::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.knizhara-Debug-ca2fb275c049340a63b5.json",
+					"name" : "5.knizhara",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "5.shopping::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-5.shopping-Debug-38030abb695cfd2d3239.json",
+					"name" : "5.shopping",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "6.game::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-6.game-Debug-dc0938d47a0ad061e892.json",
+					"name" : "6.game",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "6.kniga::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-6.kniga-Debug-91b8ae514f324fd7af80.json",
+					"name" : "6.kniga",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "6.povici_od_video_stefan_2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-6.povici_od_video_stefan_2-Debug-347144684ea8991a3cd6.json",
+					"name" : "6.povici_od_video_stefan_2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "6.task::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-6.task-Debug-a20251bed1a294e560bd.json",
+					"name" : "6.task",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "6.voz::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-6.voz-Debug-1bbf74c10e76caa782e7.json",
+					"name" : "6.voz",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "7.kartichka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-7.kartichka-Debug-c2e0f08e0004394daa2a.json",
+					"name" : "7.kartichka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "7.skijanje::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-7.skijanje-Debug-ec7d28001aa9c1e1694c.json",
+					"name" : "7.skijanje",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "7.zabaven_park::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-7.zabaven_park-Debug-4325583e05368a00e6bb.json",
+					"name" : "7.zabaven_park",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "8-9.laptop_it_store::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-8-9.laptop_it_store-Debug-0c6f72cb49a47a388f3d.json",
+					"name" : "8-9.laptop_it_store",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "8.koncerti::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-8.koncerti-Debug-27d6564ea15771c66d99.json",
+					"name" : "8.koncerti",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "8.univerzitet_od_zbirka::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-8.univerzitet_od_zbirka-Debug-6afc35abc13cb625cbf0.json",
+					"name" : "8.univerzitet_od_zbirka",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "9.timovi_i_ekipi_sortiranje_kako_8::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-9.timovi_i_ekipi_sortiranje_kako_8-Debug-e7087d41da2deb31b856.json",
+					"name" : "9.timovi_i_ekipi_sortiranje_kako_8",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "9.trudovi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-9.trudovi-Debug-ec8ab0ad9f02cde4e527.json",
+					"name" : "9.trudovi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kopii::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kopii-Debug-6174997e5dad3e265bd0.json",
+					"name" : "kopii",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kval::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kval-Debug-c5a150433fe96317c233.json",
+					"name" : "kval",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moj_kolokvium::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moj_kolokvium-Debug-4c4a452f4bbd791868fc.json",
+					"name" : "moj_kolokvium",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "na_stefan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-na_stefan-Debug-d07b104c4554a28227a9.json",
+					"name" : "na_stefan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objektno_programiranje::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objektno_programiranje-Debug-dc1753b44799e95da5ed.json",
+					"name" : "objektno_programiranje",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "primer_iskluchoci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-primer_iskluchoci-Debug-3c456069f62855c31ace.json",
+					"name" : "primer_iskluchoci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "primer_referenci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-primer_referenci-Debug-9046e36c7733c5b44fe4.json",
+					"name" : "primer_referenci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "primer_template::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-primer_template-Debug-c4a0d2a29698d11550e8.json",
+					"name" : "primer_template",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "primer_vektor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-primer_vektor-Debug-c032e087014479fe51ce.json",
+					"name" : "primer_vektor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "proba::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-proba-Debug-5dd281409d9f9229d26a.json",
+					"name" : "proba",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "proba_klasa_so_string::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-proba_klasa_so_string-Debug-da51d3edca12e4c6516b.json",
+					"name" : "proba_klasa_so_string",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "samo_cin_cout::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-samo_cin_cout-Debug-255ae2d6a02bd30d2583.json",
+					"name" : "samo_cin_cout",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "so_set::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-so_set-Debug-0f7bbcc77b19838426eb.json",
+					"name" : "so_set",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stefan_lani_ekipa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stefan_lani_ekipa-Debug-ab6e2caf0cb37fce64b5.json",
+					"name" : "stefan_lani_ekipa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stefan_lani_word::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stefan_lani_word-Debug-4520cc47a1187533deff.json",
+					"name" : "stefan_lani_word",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "template_so_iskluchok::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-template_so_iskluchok-Debug-04a7499a6b5bd6de58e8.json",
+					"name" : "template_so_iskluchok",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/sandr/CLionProjects/objektno_programiranje/cmake-build-debug",
+		"source" : "C:/Users/sandr/CLionProjects/objektno_programiranje"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 5
+	}
+}
